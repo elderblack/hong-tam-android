@@ -29,5 +29,5 @@ Các bản khác: [Releases](https://github.com/elderblack/hong-tam-android/rele
 
 ## Lưu ý
 
-- Đây là bản thử sớm, ký bằng khóa debug, chưa có trên CH Play. Bản 0.2.0 mới được chạy thử trên máy tính, chưa được xác nhận trên điện thoại thật, nên có thể gặp lỗi. Mọi máy trong phòng phải cùng lên 0.2: máy còn bản 0.1 không vào chung phòng được.
+- Đây là bản thử sớm, ký bằng khóa debug, chưa có trên CH Play. Bản 1.0.0 mới được chạy thử trên máy tính, chưa được xác nhận trên điện thoại thật, nên có thể gặp lỗi. Mọi máy trong phòng phải cùng lên 1.0.0: máy còn bản 0.1 không vào chung phòng được.
 - Nếu app gặp lỗi, nó hiện vết lỗi kèm nút **Chép lỗi** (ngay lúc đó hoặc ở lần mở sau). Chép rồi gửi cho người đã đưa bạn link này.
