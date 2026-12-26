@@ -29,5 +29,5 @@ Các bản khác: [Releases](https://github.com/elderblack/hong-tam-android/rele
 
 ## Lưu ý
 
-- Đây là bản thử, ký bằng khóa debug, chưa có trên CH Play. Bản dựng 7 mới được chạy thử trên máy tính và máy ảo, chưa được xác nhận trên điện thoại thật, nên có thể gặp lỗi. Bản dựng 4 vẫn vào chung phòng được với bản dựng 7; bản 0.1 thì không.
+- Đây là bản thử, ký bằng khóa debug, chưa có trên CH Play. Bản dựng 8 mới qua các bài test trên máy tính, chưa được xác nhận trên điện thoại thật, nên có thể gặp lỗi. Bản dựng 4 và 7 vẫn vào chung phòng được với bản dựng 8; bản 0.1 thì không.
 - Nếu app gặp lỗi, nó hiện vết lỗi kèm nút **Chép lỗi** (ngay lúc đó hoặc ở lần mở sau). Chép rồi gửi cho người đã đưa bạn link này.
